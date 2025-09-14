@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+pypdf
+python-dotenv
+openai
+faiss-cpu
+huggingface_hub

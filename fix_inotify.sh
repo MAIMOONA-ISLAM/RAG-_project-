@@ -1,0 +1,12 @@
+#!/bin/bash
+echo "🔧 Fixing inotify watch limit issue..."
+echo "Current limit: $(cat /proc/sys/fs/inotify/max_user_watches)"
+echo ""
+echo "To fix this issue, run the following commands:"
+echo "1. sudo echo 'fs.inotify.max_user_watches=524288' >> /etc/sysctl.conf"
+echo "2. sudo sysctl -p"
+echo ""
+echo "Or run this single command:"
+echo "echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p"
+echo ""
+echo "After fixing, restart the application with: ./run_app.sh"
